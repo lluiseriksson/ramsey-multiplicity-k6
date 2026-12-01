@@ -1,0 +1,11 @@
+name = "ramsey-multiplicity-k6"
+version = "1.0.0"
+defaultTargets = ["RamseyK6"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.31.0"
+
+[[lean_lib]]
+name = "RamseyK6"
